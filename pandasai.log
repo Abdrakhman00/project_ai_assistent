@@ -1,0 +1,889 @@
+2025-06-08 16:53:39 [INFO] Running PandasAI with openai LLM...
+2025-06-08 16:53:39 [INFO] Prompt ID: 93c9f635-97ed-4145-8c64-b2cb7d13f831
+2025-06-08 16:53:39 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-06-08 16:53:39 [INFO] Executing Step 0: ValidatePipelineInput
+2025-06-08 16:53:39 [INFO] Executing Step 1: CacheLookup
+2025-06-08 16:53:39 [INFO] Executing Step 2: PromptGeneration
+2025-06-08 16:53:39 [INFO] Executing Step 3: CodeGenerator
+2025-06-08 16:53:40 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-06-08 16:53:40 [INFO] Retrying request to /chat/completions in 0.497742 seconds
+2025-06-08 16:53:41 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-06-08 16:53:41 [INFO] Retrying request to /chat/completions in 0.892450 seconds
+2025-06-08 16:53:43 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-06-08 16:53:43 [ERROR] Pipeline failed on step 3: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2025-06-09 00:02:00 [INFO] Running PandasAI with openai LLM...
+2025-06-09 00:02:00 [INFO] Prompt ID: 101fd100-cabc-49fb-a21d-758839324a4f
+2025-06-09 00:02:00 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-06-09 00:02:00 [INFO] Executing Step 0: ValidatePipelineInput
+2025-06-09 00:02:00 [INFO] Executing Step 1: CacheLookup
+2025-06-09 00:02:00 [INFO] Executing Step 2: PromptGeneration
+2025-06-09 00:02:00 [INFO] Executing Step 3: CodeGenerator
+2025-06-09 00:02:07 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-09 00:02:07 [INFO] Executing Step 4: CachePopulation
+2025-06-09 00:02:07 [INFO] Executing Step 5: CodeCleaning
+2025-06-09 00:02:07 [INFO] Executing Step 6: CodeExecution
+2025-06-09 00:02:07 [INFO] Executing Step 7: ResultValidation
+2025-06-09 00:02:07 [INFO] Answer: {'type': 'number', 'value': 5}
+2025-06-09 00:02:07 [INFO] Executing Step 8: ResultParsing
+2025-06-10 01:27:32 [INFO] Running PandasAI with openai LLM...
+2025-06-10 01:27:32 [INFO] Prompt ID: cf9d6f51-6e8c-4b44-a6b0-99e116f0bcdc
+2025-06-10 01:27:32 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-06-10 01:27:32 [INFO] Executing Step 0: ValidatePipelineInput
+2025-06-10 01:27:32 [INFO] Executing Step 1: CacheLookup
+2025-06-10 01:27:32 [INFO] Executing Step 2: PromptGeneration
+2025-06-10 01:27:32 [INFO] Executing Step 3: CodeGenerator
+2025-06-10 01:27:33 [INFO] Running PandasAI with openai LLM...
+2025-06-10 01:27:33 [INFO] Prompt ID: 05fbbd1b-c13c-476d-ad3a-7bfff5c60c20
+2025-06-10 01:27:33 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-06-10 01:27:33 [INFO] Executing Step 0: ValidatePipelineInput
+2025-06-10 01:27:33 [INFO] Executing Step 1: CacheLookup
+2025-06-10 01:27:33 [INFO] Executing Step 2: PromptGeneration
+2025-06-10 01:27:33 [INFO] Executing Step 3: CodeGenerator
+2025-06-10 01:27:36 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-10 01:27:36 [INFO] Code generated:
+            ```
+            # TODO: import the required dependencies
+import pandas as pd
+
+# Assuming dfs is already declared and contains the DataFrames
+# For example, let's say dfs = [pd.DataFrame({...})]
+
+# Get the first DataFrame from the list
+df = dfs[0]
+
+# Count the number of rows and columns
+num_rows = df.shape[0]
+num_columns = df.shape[1]
+
+# Declare result var: 
+result = {
+    "type": "string",
+    "value": f"Number of rows: {num_rows}, Number of columns: {num_columns}."
+}
+
+# Print the result (optional)
+print(result)
+            ```
+            
+2025-06-10 01:27:36 [INFO] Executing Step 4: CachePopulation
+2025-06-10 01:27:36 [INFO] Executing Step 5: CodeCleaning
+2025-06-10 01:27:36 [INFO] 
+Code running:
+```
+df = dfs[0]
+num_rows = df.shape[0]
+num_columns = df.shape[1]
+result = {'type': 'string', 'value': f'Number of rows: {num_rows}, Number of columns: {num_columns}.'}
+print(result)
+        ```
+2025-06-10 01:27:36 [INFO] Executing Step 6: CodeExecution
+2025-06-10 01:27:36 [INFO] Executing Step 7: ResultValidation
+2025-06-10 01:27:37 [INFO] Answer: {'type': 'string', 'value': 'Number of rows: 11, Number of columns: 5.'}
+2025-06-10 01:27:37 [INFO] Executing Step 8: ResultParsing
+2025-06-10 01:27:41 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-10 01:27:41 [INFO] Code generated:
+            ```
+            # TODO: import the required dependencies
+import pandas as pd
+
+# Assuming dfs is already defined and contains DataFrames
+# For example, let's create a sample DataFrame similar to the one provided
+data = {
+    "OrderDate": ["2024-01-10", "2024-01-06", "2024-01-03"],
+    "SalesAmount": [1500, 1200, 2400],
+    "ProductID": [3, 1, 2],
+    "ProductName": ["Продукт C", "Продукт A", "Продукт А"],
+    "Value": [0.3, 0.5, 0.1]
+}
+dfs = [pd.DataFrame(data)]
+
+# Get the number of rows and columns
+num_rows, num_cols = dfs[0].shape
+
+# Declare result var
+result = {
+    "type": "string",
+    "value": f"DataFrame has {num_rows} rows and {num_cols} columns."
+}
+
+# Output the result
+print(result)
+            ```
+            
+2025-06-10 01:27:41 [INFO] Executing Step 4: CachePopulation
+2025-06-10 01:27:41 [INFO] Executing Step 5: CodeCleaning
+2025-06-10 01:27:41 [INFO] 
+Code running:
+```
+data = {'OrderDate': ['2024-01-10', '2024-01-06', '2024-01-03'], 'SalesAmount': [1500, 1200, 2400], 'ProductID': [3, 1, 2], 'ProductName': ['Продукт C', 'Продукт A', 'Продукт А'], 'Value': [0.3, 0.5, 0.1]}
+num_rows, num_cols = dfs[0].shape
+result = {'type': 'string', 'value': f'DataFrame has {num_rows} rows and {num_cols} columns.'}
+print(result)
+        ```
+2025-06-10 01:27:41 [INFO] Executing Step 6: CodeExecution
+2025-06-10 01:27:41 [INFO] Executing Step 7: ResultValidation
+2025-06-10 01:27:41 [INFO] Answer: {'type': 'string', 'value': 'DataFrame has 11 rows and 5 columns.'}
+2025-06-10 01:27:41 [INFO] Executing Step 8: ResultParsing
+2025-06-10 01:28:28 [INFO] Running PandasAI with openai LLM...
+2025-06-10 01:28:28 [INFO] Prompt ID: ac639b97-c456-4785-94df-32f479654b9e
+2025-06-10 01:28:28 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-06-10 01:28:28 [INFO] Executing Step 0: ValidatePipelineInput
+2025-06-10 01:28:28 [INFO] Executing Step 1: CacheLookup
+2025-06-10 01:28:28 [INFO] Executing Step 2: PromptGeneration
+2025-06-10 01:28:28 [INFO] Executing Step 3: CodeGenerator
+2025-06-10 01:28:39 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-10 01:28:39 [INFO] Executing Step 4: CachePopulation
+2025-06-10 01:28:39 [INFO] Executing Step 5: CodeCleaning
+2025-06-10 01:28:39 [INFO] Executing Step 6: CodeExecution
+2025-06-10 01:28:39 [INFO] Executing Step 7: ResultValidation
+2025-06-10 01:28:39 [INFO] Executing Step 8: ResultParsing
+2025-06-10 01:29:15 [INFO] Running PandasAI with openai LLM...
+2025-06-10 01:29:15 [INFO] Prompt ID: 0125577e-e320-4b49-9112-4aa0e79125fb
+2025-06-10 01:29:16 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-06-10 01:29:16 [INFO] Executing Step 0: ValidatePipelineInput
+2025-06-10 01:29:16 [INFO] Executing Step 1: CacheLookup
+2025-06-10 01:29:16 [INFO] Executing Step 2: PromptGeneration
+2025-06-10 01:29:16 [INFO] Executing Step 3: CodeGenerator
+2025-06-10 01:29:22 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-10 01:29:22 [INFO] Code generated:
+            ```
+            # TODO: import the required dependencies
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Assuming dfs is already defined as a list of DataFrames
+# For this example, we will use the first DataFrame in the list
+df = dfs[0]
+
+# Convert 'OrderDate' to datetime format if necessary
+df['OrderDate'] = pd.to_datetime(df['OrderDate'])
+
+# Create a histogram of SalesAmount
+plt.figure(figsize=(10, 6))
+plt.hist(df['SalesAmount'], bins=5, color='blue', alpha=0.7)
+plt.title('Sales Amount Histogram')
+plt.xlabel('Sales Amount')
+plt.ylabel('Frequency')
+plt.grid(axis='y', alpha=0.75)
+
+# Save the plot as a PNG file
+plot_filename = 'sales_histogram.png'
+plt.savefig(plot_filename)
+plt.close()
+
+# Declare result var: 
+result = {
+    "type": "plot",
+    "value": plot_filename
+}
+            ```
+            
+2025-06-10 01:29:22 [INFO] Executing Step 4: CachePopulation
+2025-06-10 01:29:22 [INFO] Executing Step 5: CodeCleaning
+2025-06-10 01:29:22 [INFO] Saving charts to C:\Users\abdr\Desktop\disser\exports\charts\temp_chart.png
+2025-06-10 01:29:22 [INFO] 
+Code running:
+```
+df = dfs[0]
+df['OrderDate'] = pd.to_datetime(df['OrderDate'])
+plt.figure(figsize=(10, 6))
+plt.hist(df['SalesAmount'], bins=5, color='blue', alpha=0.7)
+plt.title('Sales Amount Histogram')
+plt.xlabel('Sales Amount')
+plt.ylabel('Frequency')
+plt.grid(axis='y', alpha=0.75)
+plot_filename = 'C:/Users/abdr/Desktop/disser/exports/charts/temp_chart.png'
+plt.savefig(plot_filename)
+plt.close()
+result = {'type': 'plot', 'value': plot_filename}
+        ```
+2025-06-10 01:29:22 [INFO] Executing Step 6: CodeExecution
+2025-06-10 01:29:23 [INFO] Executing Step 7: ResultValidation
+2025-06-10 01:29:23 [INFO] Answer: {'type': 'plot', 'value': 'C:/Users/abdr/Desktop/disser/exports/charts/temp_chart.png'}
+2025-06-10 01:29:23 [INFO] Executing Step 8: ResultParsing
+2025-06-10 01:34:43 [INFO] Running PandasAI with openai LLM...
+2025-06-10 01:34:43 [INFO] Prompt ID: 7e93ab0f-7b15-4c1e-bb99-bcb7784f9fc5
+2025-06-10 01:34:43 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-06-10 01:34:43 [INFO] Executing Step 0: ValidatePipelineInput
+2025-06-10 01:34:43 [INFO] Executing Step 1: CacheLookup
+2025-06-10 01:34:43 [INFO] Executing Step 2: PromptGeneration
+2025-06-10 01:34:43 [INFO] Executing Step 3: CodeGenerator
+2025-06-10 01:34:52 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-10 01:34:52 [INFO] Executing Step 4: CachePopulation
+2025-06-10 01:34:52 [INFO] Executing Step 5: CodeCleaning
+2025-06-10 01:34:52 [INFO] Saving charts to C:\Users\abdr\Desktop\disser\exports\charts\temp_chart.png
+2025-06-10 01:34:52 [INFO] Executing Step 6: CodeExecution
+2025-06-10 01:34:52 [ERROR] Failed with error: Traceback (most recent call last):
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\pipelines\chat\code_execution.py", line 85, in execute
+    result = self.execute_code(code_to_run, code_context)
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\pipelines\chat\code_execution.py", line 174, in execute_code
+    exec(code, environment)
+  File "<string>", line 9, in <module>
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\safe_libs\restricted_matplotlib.py", line 75, in __getattr__
+    raise AttributeError(f"'{name}' is not allowed in RestrictedMatplotlib")
+AttributeError: 'tight_layout' is not allowed in RestrictedMatplotlib
+
+2025-06-10 01:34:52 [WARNING] Failed to execute code retrying with a correction framework [retry number: 1]
+2025-06-10 01:34:52 [INFO] Executing Pipeline: ErrorCorrectionPipeline
+2025-06-10 01:34:52 [INFO] Executing Step 0: ErrorPromptGeneration
+2025-06-10 01:34:52 [INFO] Executing Step 1: CodeGenerator
+2025-06-10 01:34:58 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-10 01:34:58 [INFO] Executing Step 2: CodeCleaning
+2025-06-10 01:34:58 [INFO] Saving charts to C:\Users\abdr\Desktop\disser\exports\charts\temp_chart.png
+2025-06-10 01:34:58 [INFO] Executing Step 7: ResultValidation
+2025-06-10 01:34:58 [INFO] Answer: {'type': 'plot', 'value': 'C:/Users/abdr/Desktop/disser/exports/charts/temp_chart.png'}
+2025-06-10 01:34:58 [INFO] Executing Step 8: ResultParsing
+2025-06-10 01:42:23 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-10 01:43:25 [DEBUG] cmd: where.exe tbb.dll
+cwd: None
+2025-06-10 01:43:25 [DEBUG] TBB already found in load path
+2025-06-10 01:43:25 [INFO] Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-06-10 01:43:25 [INFO] Disabling weekly seasonality. Run prophet with weekly_seasonality=True to override this.
+2025-06-10 01:43:25 [INFO] Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-06-10 01:43:25 [INFO] n_changepoints greater than number of observations. Using 7.
+2025-06-10 01:43:25 [DEBUG] input tempfile: C:\Users\abdr\AppData\Local\Temp\tmplna36e3j\5hg5iz5t.json
+2025-06-10 01:43:25 [DEBUG] input tempfile: C:\Users\abdr\AppData\Local\Temp\tmplna36e3j\resqdd97.json
+2025-06-10 01:43:25 [DEBUG] idx 0
+2025-06-10 01:43:25 [DEBUG] running CmdStan, num_threads: None
+2025-06-10 01:43:25 [DEBUG] CmdStan args: ['C:\\Users\\abdr\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=77344', 'data', 'file=C:\\Users\\abdr\\AppData\\Local\\Temp\\tmplna36e3j\\5hg5iz5t.json', 'init=C:\\Users\\abdr\\AppData\\Local\\Temp\\tmplna36e3j\\resqdd97.json', 'output', 'file=C:\\Users\\abdr\\AppData\\Local\\Temp\\tmplna36e3j\\prophet_modelt2ltn18c\\prophet_model-20250610014325.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-06-10 01:43:25 [INFO] Chain [1] start processing
+2025-06-10 01:43:26 [INFO] Chain [1] done processing
+2025-06-10 01:43:29 [DEBUG] cmd: where.exe tbb.dll
+cwd: None
+2025-06-10 01:43:29 [DEBUG] TBB already found in load path
+2025-06-10 01:43:29 [INFO] Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-06-10 01:43:29 [INFO] Disabling weekly seasonality. Run prophet with weekly_seasonality=True to override this.
+2025-06-10 01:43:29 [INFO] Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-06-10 01:43:29 [INFO] n_changepoints greater than number of observations. Using 7.
+2025-06-10 01:43:29 [DEBUG] input tempfile: C:\Users\abdr\AppData\Local\Temp\tmplna36e3j\tuz8lg3n.json
+2025-06-10 01:43:29 [DEBUG] input tempfile: C:\Users\abdr\AppData\Local\Temp\tmplna36e3j\x3fvj80i.json
+2025-06-10 01:43:29 [DEBUG] idx 0
+2025-06-10 01:43:29 [DEBUG] running CmdStan, num_threads: None
+2025-06-10 01:43:29 [DEBUG] CmdStan args: ['C:\\Users\\abdr\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=67734', 'data', 'file=C:\\Users\\abdr\\AppData\\Local\\Temp\\tmplna36e3j\\tuz8lg3n.json', 'init=C:\\Users\\abdr\\AppData\\Local\\Temp\\tmplna36e3j\\x3fvj80i.json', 'output', 'file=C:\\Users\\abdr\\AppData\\Local\\Temp\\tmplna36e3j\\prophet_modelkw1r59_8\\prophet_model-20250610014329.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-06-10 01:43:29 [INFO] Chain [1] start processing
+2025-06-10 01:43:29 [INFO] Chain [1] done processing
+2025-06-10 01:43:29 [DEBUG] cmd: where.exe tbb.dll
+cwd: None
+2025-06-10 01:43:30 [DEBUG] TBB already found in load path
+2025-06-10 01:43:30 [INFO] Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-06-10 01:43:30 [INFO] Disabling weekly seasonality. Run prophet with weekly_seasonality=True to override this.
+2025-06-10 01:43:30 [INFO] Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-06-10 01:43:30 [INFO] n_changepoints greater than number of observations. Using 7.
+2025-06-10 01:43:30 [DEBUG] input tempfile: C:\Users\abdr\AppData\Local\Temp\tmplna36e3j\zxskelin.json
+2025-06-10 01:43:30 [DEBUG] input tempfile: C:\Users\abdr\AppData\Local\Temp\tmplna36e3j\k2goncb7.json
+2025-06-10 01:43:30 [DEBUG] idx 0
+2025-06-10 01:43:30 [DEBUG] running CmdStan, num_threads: None
+2025-06-10 01:43:30 [DEBUG] CmdStan args: ['C:\\Users\\abdr\\AppData\\Local\\Programs\\Python\\Python310\\Lib\\site-packages\\prophet\\stan_model\\prophet_model.bin', 'random', 'seed=41546', 'data', 'file=C:\\Users\\abdr\\AppData\\Local\\Temp\\tmplna36e3j\\zxskelin.json', 'init=C:\\Users\\abdr\\AppData\\Local\\Temp\\tmplna36e3j\\k2goncb7.json', 'output', 'file=C:\\Users\\abdr\\AppData\\Local\\Temp\\tmplna36e3j\\prophet_model4xc3qphf\\prophet_model-20250610014330.csv', 'method=optimize', 'algorithm=newton', 'iter=10000']
+2025-06-10 01:43:30 [INFO] Chain [1] start processing
+2025-06-10 01:43:30 [INFO] Chain [1] done processing
+2025-06-10 01:59:40 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-10 02:01:40 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-10 08:44:50 [INFO] Running PandasAI with openai LLM...
+2025-06-10 08:44:50 [INFO] Prompt ID: 3e450f60-6dee-4a4e-b559-4f1f8641a461
+2025-06-10 08:44:50 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-06-10 08:44:50 [INFO] Executing Step 0: ValidatePipelineInput
+2025-06-10 08:44:50 [INFO] Executing Step 1: CacheLookup
+2025-06-10 08:44:50 [INFO] Executing Step 2: PromptGeneration
+2025-06-10 08:44:50 [INFO] Executing Step 3: CodeGenerator
+2025-06-10 08:44:59 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-10 08:44:59 [INFO] Executing Step 4: CachePopulation
+2025-06-10 08:44:59 [INFO] Executing Step 5: CodeCleaning
+2025-06-10 08:44:59 [INFO] Executing Step 6: CodeExecution
+2025-06-10 08:44:59 [INFO] Executing Step 7: ResultValidation
+2025-06-10 08:44:59 [INFO] Executing Step 8: ResultParsing
+2025-06-10 08:55:51 [INFO] Running PandasAI with openai LLM...
+2025-06-10 08:55:51 [INFO] Prompt ID: 33449858-e199-48a7-91e7-39070a33861f
+2025-06-10 08:55:51 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-06-10 08:55:51 [INFO] Executing Step 0: ValidatePipelineInput
+2025-06-10 08:55:51 [INFO] Executing Step 1: CacheLookup
+2025-06-10 08:55:51 [INFO] Executing Step 2: PromptGeneration
+2025-06-10 08:55:51 [INFO] Executing Step 3: CodeGenerator
+2025-06-10 08:55:58 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-10 08:55:59 [INFO] Executing Step 4: CachePopulation
+2025-06-10 08:55:59 [INFO] Executing Step 5: CodeCleaning
+2025-06-10 08:55:59 [INFO] Executing Step 6: CodeExecution
+2025-06-10 08:55:59 [INFO] Executing Step 7: ResultValidation
+2025-06-10 08:55:59 [INFO] Executing Step 8: ResultParsing
+2025-06-10 08:56:44 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-10 09:21:12 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-10 10:32:49 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-06-10 10:36:26 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-01 17:58:32 [INFO] Question: Столбчатая диаграмма: доход по каналам для каждого сегмента. 
+2025-10-01 17:58:32 [INFO] Running PandasAI with openai LLM...
+2025-10-01 17:58:32 [INFO] Prompt ID: 5bc1ba20-950f-4bd4-8745-ed9ee7456d60
+2025-10-01 17:58:32 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-10-01 17:58:32 [INFO] Executing Step 0: ValidatePipelineInput
+2025-10-01 17:58:32 [INFO] Executing Step 1: CacheLookup
+2025-10-01 17:58:32 [INFO] Executing Step 2: PromptGeneration
+2025-10-01 17:58:32 [INFO] Using prompt: <dataframe>
+dfs[0]:12x3
+Канал,Сегмент,Доход
+Дистрибутор,B2C,149847758
+Прямые продажи,LA,210093747
+Онлайн,SME,5090989
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ Столбчатая диаграмма: доход по каналам для каждого сегмента. 
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2025-10-01 17:58:32 [INFO] Executing Step 3: CodeGenerator
+2025-10-01 17:58:42 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-01 17:58:42 [INFO] Prompt used:
+            <dataframe>
+dfs[0]:12x3
+Канал,Сегмент,Доход
+Дистрибутор,B2C,149847758
+Прямые продажи,LA,210093747
+Онлайн,SME,5090989
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ Столбчатая диаграмма: доход по каналам для каждого сегмента. 
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+            
+2025-10-01 17:58:42 [INFO] Code generated:
+            ```
+            # TODO: import the required dependencies
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Sample data
+data = {
+    "Канал": ["Дистрибутор", "Прямые продажи", "Онлайн"],
+    "Сегмент": ["B2C", "LA", "SME"],
+    "Доход": [149847758, 210093747, 5090989]
+}
+
+# Create DataFrame
+dfs = [pd.DataFrame(data)]
+
+# Combine all DataFrames in dfs into one DataFrame
+df = pd.concat(dfs, ignore_index=True)
+
+# Pivot the DataFrame to get income by channel for each segment
+pivot_df = df.pivot(index='Сегмент', columns='Канал', values='Доход')
+
+# Plotting the bar chart
+ax = pivot_df.plot(kind='bar', figsize=(10, 6))
+plt.title('Доход по каналам для каждого сегмента')
+plt.xlabel('Сегмент')
+plt.ylabel('Доход')
+plt.xticks(rotation=45)
+plt.legend(title='Канал')
+plt.tight_layout()
+
+# Save the plot as a PNG file
+plot_filename = 'income_by_channel.png'
+plt.savefig(plot_filename)
+
+# Declare result var
+result = {
+    "type": "plot",
+    "value": plot_filename
+}
+            ```
+            
+2025-10-01 17:58:42 [INFO] Executing Step 4: CachePopulation
+2025-10-01 17:58:42 [INFO] Executing Step 5: CodeCleaning
+2025-10-01 17:58:42 [INFO] Saving charts to C:\Users\abdr\Desktop\disser\exports\charts\temp_chart.png
+2025-10-01 17:58:42 [INFO] 
+Code running:
+```
+data = {'Канал': ['Дистрибутор', 'Прямые продажи', 'Онлайн'], 'Сегмент': ['B2C', 'LA', 'SME'], 'Доход': [149847758, 210093747, 5090989]}
+df = pd.concat(dfs, ignore_index=True)
+pivot_df = df.pivot(index='Сегмент', columns='Канал', values='Доход')
+ax = pivot_df.plot(kind='bar', figsize=(10, 6))
+plt.title('Доход по каналам для каждого сегмента')
+plt.xlabel('Сегмент')
+plt.ylabel('Доход')
+plt.xticks(rotation=45)
+plt.legend(title='Канал')
+plt.tight_layout()
+plot_filename = 'C:/Users/abdr/Desktop/disser/exports/charts/temp_chart.png'
+plt.savefig(plot_filename)
+result = {'type': 'plot', 'value': plot_filename}
+        ```
+2025-10-01 17:58:42 [INFO] Executing Step 6: CodeExecution
+2025-10-01 17:58:42 [ERROR] Failed with error: Traceback (most recent call last):
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\pipelines\chat\code_execution.py", line 85, in execute
+    result = self.execute_code(code_to_run, code_context)
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\pipelines\chat\code_execution.py", line 174, in execute_code
+    exec(code, environment)
+  File "<string>", line 10, in <module>
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\safe_libs\restricted_matplotlib.py", line 75, in __getattr__
+    raise AttributeError(f"'{name}' is not allowed in RestrictedMatplotlib")
+AttributeError: 'tight_layout' is not allowed in RestrictedMatplotlib
+
+2025-10-01 17:58:42 [WARNING] Failed to execute code retrying with a correction framework [retry number: 1]
+2025-10-01 17:58:42 [INFO] Executing Pipeline: ErrorCorrectionPipeline
+2025-10-01 17:58:42 [INFO] Executing Step 0: ErrorPromptGeneration
+2025-10-01 17:58:42 [INFO] Using prompt: <dataframe>
+dfs[0]:12x3
+Канал,Сегмент,Доход
+Дистрибутор,B2C,149847758
+Прямые продажи,LA,210093747
+Онлайн,SME,5090989
+</dataframe>
+
+
+The user asked the following question:
+### QUERY
+ Столбчатая диаграмма: доход по каналам для каждого сегмента. 
+
+You generated this python code:
+data = {'Канал': ['Дистрибутор', 'Прямые продажи', 'Онлайн'], 'Сегмент': ['B2C', 'LA', 'SME'], 'Доход': [149847758, 210093747, 5090989]}
+df = pd.concat(dfs, ignore_index=True)
+pivot_df = df.pivot(index='Сегмент', columns='Канал', values='Доход')
+ax = pivot_df.plot(kind='bar', figsize=(10, 6))
+plt.title('Доход по каналам для каждого сегмента')
+plt.xlabel('Сегмент')
+plt.ylabel('Доход')
+plt.xticks(rotation=45)
+plt.legend(title='Канал')
+plt.tight_layout()
+plot_filename = 'C:/Users/abdr/Desktop/disser/exports/charts/temp_chart.png'
+plt.savefig(plot_filename)
+result = {'type': 'plot', 'value': plot_filename}
+
+It fails with the following error:
+Traceback (most recent call last):
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\pipelines\chat\code_execution.py", line 85, in execute
+    result = self.execute_code(code_to_run, code_context)
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\pipelines\chat\code_execution.py", line 174, in execute_code
+    exec(code, environment)
+  File "<string>", line 10, in <module>
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\safe_libs\restricted_matplotlib.py", line 75, in __getattr__
+    raise AttributeError(f"'{name}' is not allowed in RestrictedMatplotlib")
+AttributeError: 'tight_layout' is not allowed in RestrictedMatplotlib
+
+
+Fix the python code above and return the new python code:
+2025-10-01 17:58:42 [INFO] Executing Step 1: CodeGenerator
+2025-10-01 17:58:49 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-01 17:58:49 [INFO] Prompt used:
+            <dataframe>
+dfs[0]:12x3
+Канал,Сегмент,Доход
+Дистрибутор,B2C,149847758
+Прямые продажи,LA,210093747
+Онлайн,SME,5090989
+</dataframe>
+
+
+The user asked the following question:
+### QUERY
+ Столбчатая диаграмма: доход по каналам для каждого сегмента. 
+
+You generated this python code:
+data = {'Канал': ['Дистрибутор', 'Прямые продажи', 'Онлайн'], 'Сегмент': ['B2C', 'LA', 'SME'], 'Доход': [149847758, 210093747, 5090989]}
+df = pd.concat(dfs, ignore_index=True)
+pivot_df = df.pivot(index='Сегмент', columns='Канал', values='Доход')
+ax = pivot_df.plot(kind='bar', figsize=(10, 6))
+plt.title('Доход по каналам для каждого сегмента')
+plt.xlabel('Сегмент')
+plt.ylabel('Доход')
+plt.xticks(rotation=45)
+plt.legend(title='Канал')
+plt.tight_layout()
+plot_filename = 'C:/Users/abdr/Desktop/disser/exports/charts/temp_chart.png'
+plt.savefig(plot_filename)
+result = {'type': 'plot', 'value': plot_filename}
+
+It fails with the following error:
+Traceback (most recent call last):
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\pipelines\chat\code_execution.py", line 85, in execute
+    result = self.execute_code(code_to_run, code_context)
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\pipelines\chat\code_execution.py", line 174, in execute_code
+    exec(code, environment)
+  File "<string>", line 10, in <module>
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\safe_libs\restricted_matplotlib.py", line 75, in __getattr__
+    raise AttributeError(f"'{name}' is not allowed in RestrictedMatplotlib")
+AttributeError: 'tight_layout' is not allowed in RestrictedMatplotlib
+
+
+Fix the python code above and return the new python code:
+            
+2025-10-01 17:58:49 [INFO] Code generated:
+            ```
+            import pandas as pd
+import matplotlib.pyplot as plt
+
+# Sample data
+data = {
+    'Канал': ['Дистрибутор', 'Прямые продажи', 'Онлайн'],
+    'Сегмент': ['B2C', 'LA', 'SME'],
+    'Доход': [149847758, 210093747, 5090989]
+}
+
+# Create DataFrame
+df = pd.DataFrame(data)
+
+# Pivot the DataFrame
+pivot_df = df.pivot(index='Сегмент', columns='Канал', values='Доход')
+
+# Plotting
+ax = pivot_df.plot(kind='bar', figsize=(10, 6))
+plt.title('Доход по каналам для каждого сегмента')
+plt.xlabel('Сегмент')
+plt.ylabel('Доход')
+plt.xticks(rotation=45)
+plt.legend(title='Канал')
+
+# Save the plot
+plot_filename = 'C:/Users/abdr/Desktop/disser/exports/charts/temp_chart.png'
+plt.savefig(plot_filename)
+
+# Return result
+result = {'type': 'plot', 'value': plot_filename}
+            ```
+            
+2025-10-01 17:58:49 [INFO] Executing Step 2: CodeCleaning
+2025-10-01 17:58:49 [INFO] Saving charts to C:\Users\abdr\Desktop\disser\exports\charts\temp_chart.png
+2025-10-01 17:58:49 [INFO] 
+Code running:
+```
+data = {'Канал': ['Дистрибутор', 'Прямые продажи', 'Онлайн'], 'Сегмент': ['B2C', 'LA', 'SME'], 'Доход': [149847758, 210093747, 5090989]}
+df = dfs[0]
+pivot_df = df.pivot(index='Сегмент', columns='Канал', values='Доход')
+ax = pivot_df.plot(kind='bar', figsize=(10, 6))
+plt.title('Доход по каналам для каждого сегмента')
+plt.xlabel('Сегмент')
+plt.ylabel('Доход')
+plt.xticks(rotation=45)
+plt.legend(title='Канал')
+plot_filename = 'C:/Users/abdr/Desktop/disser/exports/charts/temp_chart.png'
+plt.savefig(plot_filename)
+result = {'type': 'plot', 'value': plot_filename}
+        ```
+2025-10-01 17:58:50 [INFO] Executing Step 7: ResultValidation
+2025-10-01 17:58:50 [INFO] Answer: {'type': 'plot', 'value': 'C:/Users/abdr/Desktop/disser/exports/charts/temp_chart.png'}
+2025-10-01 17:58:50 [INFO] Executing Step 8: ResultParsing
+2025-10-01 17:58:59 [INFO] Question: Столбчатая диаграмма: доход по каналам для каждого сегмента. 
+2025-10-01 17:58:59 [INFO] Running PandasAI with openai LLM...
+2025-10-01 17:58:59 [INFO] Prompt ID: 0633a912-558f-40d5-9a17-00aaf55f5b60
+2025-10-01 17:58:59 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-10-01 17:58:59 [INFO] Executing Step 0: ValidatePipelineInput
+2025-10-01 17:58:59 [INFO] Executing Step 1: CacheLookup
+2025-10-01 17:58:59 [INFO] Using cached response
+2025-10-01 17:58:59 [INFO] Executing Step 2: PromptGeneration
+2025-10-01 17:58:59 [INFO] Executing Step 2: Skipping...
+2025-10-01 17:58:59 [INFO] Executing Step 3: CodeGenerator
+2025-10-01 17:58:59 [INFO] Executing Step 3: Skipping...
+2025-10-01 17:58:59 [INFO] Executing Step 4: CachePopulation
+2025-10-01 17:58:59 [INFO] Executing Step 4: Skipping...
+2025-10-01 17:58:59 [INFO] Executing Step 5: CodeCleaning
+2025-10-01 17:58:59 [INFO] Saving charts to C:\Users\abdr\Desktop\disser\exports\charts\temp_chart.png
+2025-10-01 17:58:59 [INFO] 
+Code running:
+```
+data = {'Канал': ['Дистрибутор', 'Прямые продажи', 'Онлайн'], 'Сегмент': ['B2C', 'LA', 'SME'], 'Доход': [149847758, 210093747, 5090989]}
+df = pd.concat(dfs, ignore_index=True)
+pivot_df = df.pivot(index='Сегмент', columns='Канал', values='Доход')
+ax = pivot_df.plot(kind='bar', figsize=(10, 6))
+plt.title('Доход по каналам для каждого сегмента')
+plt.xlabel('Сегмент')
+plt.ylabel('Доход')
+plt.xticks(rotation=45)
+plt.legend(title='Канал')
+plt.tight_layout()
+plot_filename = 'C:/Users/abdr/Desktop/disser/exports/charts/temp_chart.png'
+plt.savefig(plot_filename)
+result = {'type': 'plot', 'value': plot_filename}
+        ```
+2025-10-01 17:58:59 [INFO] Executing Step 6: CodeExecution
+2025-10-01 17:59:00 [ERROR] Failed with error: Traceback (most recent call last):
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\pipelines\chat\code_execution.py", line 85, in execute
+    result = self.execute_code(code_to_run, code_context)
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\pipelines\chat\code_execution.py", line 174, in execute_code
+    exec(code, environment)
+  File "<string>", line 10, in <module>
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\safe_libs\restricted_matplotlib.py", line 75, in __getattr__
+    raise AttributeError(f"'{name}' is not allowed in RestrictedMatplotlib")
+AttributeError: 'tight_layout' is not allowed in RestrictedMatplotlib
+
+2025-10-01 17:59:00 [WARNING] Failed to execute code retrying with a correction framework [retry number: 1]
+2025-10-01 17:59:00 [INFO] Executing Pipeline: ErrorCorrectionPipeline
+2025-10-01 17:59:00 [INFO] Executing Step 0: ErrorPromptGeneration
+2025-10-01 17:59:00 [INFO] Using prompt: <dataframe>
+dfs[0]:12x3
+Канал,Сегмент,Доход
+Онлайн,SME,210093747
+Дистрибутор,B2C,149847758
+Прямые продажи,LA,0
+</dataframe>
+
+
+The user asked the following question:
+### QUERY
+ Столбчатая диаграмма: доход по каналам для каждого сегмента. 
+
+You generated this python code:
+data = {'Канал': ['Дистрибутор', 'Прямые продажи', 'Онлайн'], 'Сегмент': ['B2C', 'LA', 'SME'], 'Доход': [149847758, 210093747, 5090989]}
+df = pd.concat(dfs, ignore_index=True)
+pivot_df = df.pivot(index='Сегмент', columns='Канал', values='Доход')
+ax = pivot_df.plot(kind='bar', figsize=(10, 6))
+plt.title('Доход по каналам для каждого сегмента')
+plt.xlabel('Сегмент')
+plt.ylabel('Доход')
+plt.xticks(rotation=45)
+plt.legend(title='Канал')
+plt.tight_layout()
+plot_filename = 'C:/Users/abdr/Desktop/disser/exports/charts/temp_chart.png'
+plt.savefig(plot_filename)
+result = {'type': 'plot', 'value': plot_filename}
+
+It fails with the following error:
+Traceback (most recent call last):
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\pipelines\chat\code_execution.py", line 85, in execute
+    result = self.execute_code(code_to_run, code_context)
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\pipelines\chat\code_execution.py", line 174, in execute_code
+    exec(code, environment)
+  File "<string>", line 10, in <module>
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\safe_libs\restricted_matplotlib.py", line 75, in __getattr__
+    raise AttributeError(f"'{name}' is not allowed in RestrictedMatplotlib")
+AttributeError: 'tight_layout' is not allowed in RestrictedMatplotlib
+
+
+Fix the python code above and return the new python code:
+2025-10-01 17:59:00 [INFO] Executing Step 1: CodeGenerator
+2025-10-01 17:59:07 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-10-01 17:59:07 [INFO] Prompt used:
+            <dataframe>
+dfs[0]:12x3
+Канал,Сегмент,Доход
+Онлайн,SME,210093747
+Дистрибутор,B2C,149847758
+Прямые продажи,LA,0
+</dataframe>
+
+
+The user asked the following question:
+### QUERY
+ Столбчатая диаграмма: доход по каналам для каждого сегмента. 
+
+You generated this python code:
+data = {'Канал': ['Дистрибутор', 'Прямые продажи', 'Онлайн'], 'Сегмент': ['B2C', 'LA', 'SME'], 'Доход': [149847758, 210093747, 5090989]}
+df = pd.concat(dfs, ignore_index=True)
+pivot_df = df.pivot(index='Сегмент', columns='Канал', values='Доход')
+ax = pivot_df.plot(kind='bar', figsize=(10, 6))
+plt.title('Доход по каналам для каждого сегмента')
+plt.xlabel('Сегмент')
+plt.ylabel('Доход')
+plt.xticks(rotation=45)
+plt.legend(title='Канал')
+plt.tight_layout()
+plot_filename = 'C:/Users/abdr/Desktop/disser/exports/charts/temp_chart.png'
+plt.savefig(plot_filename)
+result = {'type': 'plot', 'value': plot_filename}
+
+It fails with the following error:
+Traceback (most recent call last):
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\pipelines\chat\code_execution.py", line 85, in execute
+    result = self.execute_code(code_to_run, code_context)
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\pipelines\chat\code_execution.py", line 174, in execute_code
+    exec(code, environment)
+  File "<string>", line 10, in <module>
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\safe_libs\restricted_matplotlib.py", line 75, in __getattr__
+    raise AttributeError(f"'{name}' is not allowed in RestrictedMatplotlib")
+AttributeError: 'tight_layout' is not allowed in RestrictedMatplotlib
+
+
+Fix the python code above and return the new python code:
+            
+2025-10-01 17:59:07 [INFO] Code generated:
+            ```
+            import pandas as pd
+import matplotlib.pyplot as plt
+
+# Sample data
+data = {
+    'Канал': ['Онлайн', 'Дистрибутор', 'Прямые продажи'],
+    'Сегмент': ['SME', 'B2C', 'LA'],
+    'Доход': [210093747, 149847758, 0]
+}
+
+# Create DataFrame
+df = pd.DataFrame(data)
+
+# Pivot the DataFrame
+pivot_df = df.pivot(index='Сегмент', columns='Канал', values='Доход')
+
+# Plotting
+ax = pivot_df.plot(kind='bar', figsize=(10, 6))
+plt.title('Доход по каналам для каждого сегмента')
+plt.xlabel('Сегмент')
+plt.ylabel('Доход')
+plt.xticks(rotation=45)
+plt.legend(title='Канал')
+
+# Save the plot
+plot_filename = 'C:/Users/abdr/Desktop/disser/exports/charts/temp_chart.png'
+plt.savefig(plot_filename)
+
+# Return result
+result = {'type': 'plot', 'value': plot_filename}
+            ```
+            
+2025-10-01 17:59:07 [INFO] Executing Step 2: CodeCleaning
+2025-10-01 17:59:07 [INFO] Saving charts to C:\Users\abdr\Desktop\disser\exports\charts\temp_chart.png
+2025-10-01 17:59:07 [INFO] 
+Code running:
+```
+data = {'Канал': ['Онлайн', 'Дистрибутор', 'Прямые продажи'], 'Сегмент': ['SME', 'B2C', 'LA'], 'Доход': [210093747, 149847758, 0]}
+df = dfs[0]
+pivot_df = df.pivot(index='Сегмент', columns='Канал', values='Доход')
+ax = pivot_df.plot(kind='bar', figsize=(10, 6))
+plt.title('Доход по каналам для каждого сегмента')
+plt.xlabel('Сегмент')
+plt.ylabel('Доход')
+plt.xticks(rotation=45)
+plt.legend(title='Канал')
+plot_filename = 'C:/Users/abdr/Desktop/disser/exports/charts/temp_chart.png'
+plt.savefig(plot_filename)
+result = {'type': 'plot', 'value': plot_filename}
+        ```
+2025-10-01 17:59:08 [INFO] Executing Step 7: ResultValidation
+2025-10-01 17:59:08 [INFO] Answer: {'type': 'plot', 'value': 'C:/Users/abdr/Desktop/disser/exports/charts/temp_chart.png'}
+2025-10-01 17:59:08 [INFO] Executing Step 8: ResultParsing
+2025-10-01 18:00:20 [INFO] Question: Столбчатая диаграмма: доход по каналам для каждого сегмента. 
+2025-10-01 18:00:20 [INFO] Running PandasAI with openai LLM...
+2025-10-01 18:00:20 [INFO] Prompt ID: 8e213c45-0690-4037-80a2-328edc740d5d
+2025-10-01 18:00:20 [INFO] Executing Pipeline: GenerateChatPipeline
+2025-10-01 18:00:20 [INFO] Executing Step 0: ValidatePipelineInput
+2025-10-01 18:00:20 [INFO] Executing Step 1: CacheLookup
+2025-10-01 18:00:20 [INFO] Using cached response
+2025-10-01 18:00:20 [INFO] Executing Step 2: PromptGeneration
+2025-10-01 18:00:20 [INFO] Executing Step 2: Skipping...
+2025-10-01 18:00:20 [INFO] Executing Step 3: CodeGenerator
+2025-10-01 18:00:20 [INFO] Executing Step 3: Skipping...
+2025-10-01 18:00:20 [INFO] Executing Step 4: CachePopulation
+2025-10-01 18:00:20 [INFO] Executing Step 4: Skipping...
+2025-10-01 18:00:20 [INFO] Executing Step 5: CodeCleaning
+2025-10-01 18:00:20 [INFO] Saving charts to C:\Users\abdr\Desktop\disser\exports\charts\temp_chart.png
+2025-10-01 18:00:20 [INFO] 
+Code running:
+```
+data = {'Канал': ['Дистрибутор', 'Прямые продажи', 'Онлайн'], 'Сегмент': ['B2C', 'LA', 'SME'], 'Доход': [149847758, 210093747, 5090989]}
+df = pd.concat(dfs, ignore_index=True)
+pivot_df = df.pivot(index='Сегмент', columns='Канал', values='Доход')
+ax = pivot_df.plot(kind='bar', figsize=(10, 6))
+plt.title('Доход по каналам для каждого сегмента')
+plt.xlabel('Сегмент')
+plt.ylabel('Доход')
+plt.xticks(rotation=45)
+plt.legend(title='Канал')
+plt.tight_layout()
+plot_filename = 'C:/Users/abdr/Desktop/disser/exports/charts/temp_chart.png'
+plt.savefig(plot_filename)
+result = {'type': 'plot', 'value': plot_filename}
+        ```
+2025-10-01 18:00:20 [INFO] Executing Step 6: CodeExecution
+2025-10-01 18:00:20 [ERROR] Failed with error: Traceback (most recent call last):
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\pipelines\chat\code_execution.py", line 85, in execute
+    result = self.execute_code(code_to_run, code_context)
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\pipelines\chat\code_execution.py", line 174, in execute_code
+    exec(code, environment)
+  File "<string>", line 10, in <module>
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\safe_libs\restricted_matplotlib.py", line 75, in __getattr__
+    raise AttributeError(f"'{name}' is not allowed in RestrictedMatplotlib")
+AttributeError: 'tight_layout' is not allowed in RestrictedMatplotlib
+
+2025-10-01 18:00:20 [WARNING] Failed to execute code retrying with a correction framework [retry number: 1]
+2025-10-01 18:00:20 [INFO] Executing Pipeline: ErrorCorrectionPipeline
+2025-10-01 18:00:20 [INFO] Executing Step 0: ErrorPromptGeneration
+2025-10-01 18:00:20 [INFO] Using prompt: <dataframe>
+dfs[0]:12x3
+Канал,Сегмент,Доход
+Дистрибутор,LA,4816858796
+Онлайн,B2C,6376706703
+Прямые продажи,SME,5303940118
+</dataframe>
+
+
+The user asked the following question:
+### QUERY
+ Столбчатая диаграмма: доход по каналам для каждого сегмента. 
+
+You generated this python code:
+data = {'Канал': ['Дистрибутор', 'Прямые продажи', 'Онлайн'], 'Сегмент': ['B2C', 'LA', 'SME'], 'Доход': [149847758, 210093747, 5090989]}
+df = pd.concat(dfs, ignore_index=True)
+pivot_df = df.pivot(index='Сегмент', columns='Канал', values='Доход')
+ax = pivot_df.plot(kind='bar', figsize=(10, 6))
+plt.title('Доход по каналам для каждого сегмента')
+plt.xlabel('Сегмент')
+plt.ylabel('Доход')
+plt.xticks(rotation=45)
+plt.legend(title='Канал')
+plt.tight_layout()
+plot_filename = 'C:/Users/abdr/Desktop/disser/exports/charts/temp_chart.png'
+plt.savefig(plot_filename)
+result = {'type': 'plot', 'value': plot_filename}
+
+It fails with the following error:
+Traceback (most recent call last):
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\pipelines\chat\code_execution.py", line 85, in execute
+    result = self.execute_code(code_to_run, code_context)
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\pipelines\chat\code_execution.py", line 174, in execute_code
+    exec(code, environment)
+  File "<string>", line 10, in <module>
+  File "C:\Users\abdr\AppData\Local\Programs\Python\Python310\lib\site-packages\pandasai\safe_libs\restricted_matplotlib.py", line 75, in __getattr__
+    raise AttributeError(f"'{name}' is not allowed in RestrictedMatplotlib")
+AttributeError: 'tight_layout' is not allowed in RestrictedMatplotlib
+
+
+Fix the python code above and return the new python code:
+2025-10-01 18:00:20 [INFO] Executing Step 1: CodeGenerator
+2025-10-01 18:00:20 [INFO] Retrying request to /chat/completions in 0.495821 seconds
+2025-10-01 18:00:20 [INFO] Retrying request to /chat/completions in 0.971482 seconds
+2025-10-01 18:00:21 [ERROR] Pipeline failed on step 1: Connection error.
+2025-10-01 18:00:22 [ERROR] Pipeline failed on step 6: Connection error.
